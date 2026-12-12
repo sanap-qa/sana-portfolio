@@ -6,7 +6,6 @@ import {
   X,
   Download,
   Mail,
-  Phone,
   CheckCircle2,
   Terminal,
   Activity,
@@ -809,7 +808,7 @@ export default function App() {
             ))}
           </div>
           <div className="font-mono text-xs text-[#8E929B] border-t border-[#262626] pt-6">
-            sanasaidhali.mkd@gmail.com · +91 8137064887
+            sanasaidhali.mkd@gmail.com
           </div>
         </div>
       )}
@@ -1047,10 +1046,10 @@ export default function App() {
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-10 md:gap-12">
           {impactNumbers.map((stat, idx) => (
             <ScrollReveal key={stat.label} delay={idx * 70}>
-              <div className="flex flex-col">
+              <div className="@container flex flex-col min-w-0">
                 <span
-                  className="font-syne font-extrabold text-[#1FE888] leading-none tracking-[-0.03em]"
-                  style={{ fontSize: 'clamp(42px, 5vw, 72px)' }}
+                  className="font-syne font-extrabold text-[#1FE888] leading-none tracking-[-0.03em] whitespace-nowrap"
+                  style={{ fontSize: 'min(18cqw, 72px)' }}
                 >
                   {stat.value}
                 </span>
@@ -1217,11 +1216,6 @@ export default function App() {
             </div>
 
             <div className="flex flex-wrap items-center gap-6 mt-10 pt-8 border-t border-[#0D0D0D]/15 font-mono text-xs text-[#0D0D0D]/80">
-              <a href="tel:+918137064887" className="inline-flex items-center gap-2 hover:underline">
-                <Phone className="w-3.5 h-3.5" />
-                <span>+91 8137064887</span>
-              </a>
-              <span>·</span>
               <a
                 href="https://linkedin.com/in/sana-p-36856b206"
                 target="_blank"
@@ -1243,10 +1237,6 @@ export default function App() {
           <div className="flex flex-wrap items-center justify-center gap-4 md:gap-6">
             <a href="mailto:sanasaidhali.mkd@gmail.com" className="hover:text-[#1FE888] transition-colors lowercase tracking-normal">
               sanasaidhali.mkd@gmail.com
-            </a>
-            <span className="hidden sm:inline text-[#262626]">·</span>
-            <a href="tel:+918137064887" className="hover:text-[#1FE888] transition-colors">
-              +91 8137064887
             </a>
             <span className="hidden sm:inline text-[#262626]">·</span>
             <a
@@ -1282,7 +1272,7 @@ export default function App() {
                   Senior Software Test Engineer · QA Lead
                 </p>
                 <p className="font-mono text-[11px] text-[#8E929B] mt-2">
-                  Malappuram, Kerala · +91 8137064887 · sanasaidhali.mkd@gmail.com
+                  Malappuram, Kerala · sanasaidhali.mkd@gmail.com
                 </p>
               </div>
               <button
